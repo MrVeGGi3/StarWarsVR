@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://c7hc8uwi18lug"]
+
+[ext_resource type="PackedScene" uid="uid://bpuu5lr28oke8" path="res://3D Models/clone_barracks/scene.gltf" id="1_hjgbq"]
+[ext_resource type="PackedScene" path="res://Scenes/Testing/ForceCube.tscn" id="2_gl32j"]
+[ext_resource type="PackedScene" uid="uid://c3sijepp8sel8" path="res://Scenes/Player.tscn" id="3_dyet4"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lh4aj"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_5vp1b"]
+size = Vector3(6, 2, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1htg2"]
+size = Vector3(30.478516, 10, 1)
+
+[node name="TutorialScene" type="Node3D" unique_id=130630616]
+
+[node name="Sketchfab_Scene" parent="." unique_id=1050479698 instance=ExtResource("1_hjgbq")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -41.302032, 0)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=571899344]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.159978, 4.061156, -2.3255596)
+material_override = SubResource("StandardMaterial3D_lh4aj")
+mesh = SubResource("BoxMesh_5vp1b")
+
+[node name="ForceCube" parent="." unique_id=1333080046 instance=ExtResource("2_gl32j")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.0452423, 5.1838784, -2.3005087)
+
+[node name="ForceCube2" parent="." unique_id=484851139 instance=ExtResource("2_gl32j")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.6755323, 5.1838784, -2.3005087)
+
+[node name="ForceCube3" parent="." unique_id=1059351253 instance=ExtResource("2_gl32j")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.3062863, 5.1838784, -2.3005087)
+
+[node name="ForceCube4" parent="." unique_id=1892155262 instance=ExtResource("2_gl32j")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.4419513, 5.1838784, -2.3005087)
+
+[node name="ForceCube5" parent="." unique_id=779476628 instance=ExtResource("2_gl32j")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.686291, 5.1838784, -2.3005087)
+
+[node name="Player" parent="." unique_id=916039665 instance=ExtResource("3_dyet4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.9367843, 3.8694425, 3.0703492)
+
+[node name="StaticBody3D2" type="StaticBody3D" parent="." unique_id=93260925]
+collision_layer = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D2" unique_id=1804597959]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.658147, 4.5, 8.716517)
+shape = SubResource("BoxShape3D_1htg2")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="StaticBody3D2" unique_id=488124187]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.658147, 6.279298, -21.967272)
+shape = SubResource("BoxShape3D_1htg2")
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="StaticBody3D2" unique_id=1907229806]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 13.811936, 6.279298, -6.4051037)
+shape = SubResource("BoxShape3D_1htg2")
+
+[node name="CollisionShape3D4" type="CollisionShape3D" parent="StaticBody3D2" unique_id=1999082892]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1.6122229, 6.279298, -6.4051037)
+shape = SubResource("BoxShape3D_1htg2")

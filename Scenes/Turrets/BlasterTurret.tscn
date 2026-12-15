@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://bkkm3wkyjng47"]
 
 [ext_resource type="Script" uid="uid://cxl3i348ek5dw" path="res://Scripts/Turret/blaster_turret.gd" id="1_6h0kx"]
-[ext_resource type="PackedScene" uid="uid://dfr1qipybgf6b" path="res://Scenes/PortableTurret.tscn" id="1_ingw4"]
-[ext_resource type="PackedScene" uid="uid://cqem2kgi0lqc2" path="res://Scenes/Blaster.tscn" id="2_8ophs"]
+[ext_resource type="PackedScene" uid="uid://dfr1qipybgf6b" path="res://Scenes/Turrets/PortableTurret.tscn" id="1_ingw4"]
+[ext_resource type="PackedScene" uid="uid://cqem2kgi0lqc2" path="res://Scenes/Itens/Blaster.tscn" id="2_8ophs"]
 
 [node name="BlasterTurret" type="Node3D" unique_id=725125303 node_paths=PackedStringArray("muzzle") groups=["enemies"]]
 script = ExtResource("1_6h0kx")

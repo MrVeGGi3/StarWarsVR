@@ -25,6 +25,7 @@ general/3d_panning_strength=1.0
 
 [autoload]
 
+XRInitializer="*uid://y6ksqny4ns6"
 XRToolsUserSettings="*uid://bqgb8i74tm0t"
 XRToolsRumbleManager="*uid://by853dk86g1qw"
 

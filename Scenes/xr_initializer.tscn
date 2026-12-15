@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://y6ksqny4ns6"]
+
+[ext_resource type="Script" uid="uid://ci16fcf1s7an2" path="res://Scripts/xr_initializer.gd" id="1_4h35q"]
+
+[node name="XRInitializer" type="Node3D" unique_id=1719514075]
+script = ExtResource("1_4h35q")

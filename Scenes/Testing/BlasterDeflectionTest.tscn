@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bfky7gqee6aj3"]
 
 [ext_resource type="Texture2D" uid="uid://u5g0w2q7kxf" path="res://Texture/WhiteBoxPrototype.png" id="1_1f2mo"]
-[ext_resource type="PackedScene" uid="uid://bkkm3wkyjng47" path="res://Scenes/BlasterTurret.tscn" id="2_nvwve"]
+[ext_resource type="PackedScene" uid="uid://bkkm3wkyjng47" path="res://Scenes/Turrets/BlasterTurret.tscn" id="2_nvwve"]
 [ext_resource type="PackedScene" uid="uid://c3sijepp8sel8" path="res://Scenes/Player.tscn" id="3_nvwve"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_f2xod"]
